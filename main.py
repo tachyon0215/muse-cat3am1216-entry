@@ -2,9 +2,11 @@
 
 from pathlib import Path
 
+# Two-beat status text: the catch, the shoe, then the cat walks away
+# from its own case. See SELECTION.md for the scored shortlist.
 ENTRY = (
-    "good news: i caught the moth. bad news: it's in your shoe, "
-    "and i've lost interest in the case."
+    "good news: i caught the moth. "
+    "bad news: it's in your shoe, and i've lost interest in the case."
 )
 
 
